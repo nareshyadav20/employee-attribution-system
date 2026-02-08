@@ -1,0 +1,9 @@
+EmployeeID,Age,Department,JobRole,MonthlyIncome,YearsAtCompany,JobSatisfaction,WorkLifeBalance,Attrition,Gender
+101,25,Sales,Sales Executive,25000,1,2,2,Yes,Male
+102,30,HR,HR Manager,30000,2,3,3,Yes,Female
+103,45,IT,Developer,60000,10,4,4,No,Male
+104,28,Sales,Sales Executive,28000,2,2,2,Yes,Female
+105,35,IT,Developer,55000,6,3,3,No,Male
+106,40,HR,HR Executive,32000,8,3,3,No,Female
+107,26,Sales,Sales Representative,24000,1,1,2,Yes,Male
+108,50,IT,Manager,80000,15,4,4,No,Male
